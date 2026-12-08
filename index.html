@@ -1,0 +1,1256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b18">
+    <title>CyberShield | Interactive Cybersecurity Awareness System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CYBERSHIELD SCHOOL IDENTITY HEADER -->
+<header class="main-header">
+
+    <div class="brand">
+
+        <!-- OFFICIAL SCHOOL LOGO PLACEHOLDER -->
+        <img
+            src="school-logo.png"
+            alt="Sainik School Ambikapur Official Emblem"
+            class="school-logo"
+        >
+
+        <div class="brand-text">
+            <span class="brand-name">CYBERSHIELD</span>
+            <span class="brand-subtitle">CYBER SAFETY LAB</span>
+        </div>
+
+    </div>
+
+    <div class="school-motto">
+        <span class="motto-hindi">चरैवेति चरैवेति</span>
+        <span class="motto-english">KEEP MOVING</span>
+    </div>
+
+    <div class="header-right">
+        <span class="status">● CYBER SAFETY LAB</span>
+        <span class="system-status" id="systemStatus">SYSTEM ONLINE</span>
+    </div>
+
+</header>
+
+<!-- SCHOOL AND EXHIBITION IDENTITY -->
+<!-- SAINIK SCHOOL AMBIKAPUR EXHIBITION IDENTITY -->
+<section class="exhibition-banner school-exhibition-banner">
+
+    <div class="exhibition-top-label">
+        <span>SAINIK SCHOOL AMBIKAPUR</span>
+        <span class="exhibition-divider">✦</span>
+        <span>EST. 2008</span>
+    </div>
+
+    <h1>SAINIK SCHOOL AMBIKAPUR</h1>
+
+    <div class="exhibition-accent"></div>
+
+    <h2>SCIENCE EXHIBITION 2026-27</h2>
+
+    <p class="school-exhibition-motto">
+        चरैवेति चरैवेति — KEEP MOVING
+    </p>
+
+    <div class="exhibition-project-label">
+        <span>PROJECT PRESENTATION</span>
+        <span>CYBERSHIELD</span>
+    </div>
+
+</section>
+
+<!-- DEVELOPER CREDITS -->
+<section class="developer-panel">
+    <p class="eyebrow">PROJECT DEVELOPMENT TEAM</p>
+    <h2>DEVELOPED BY</h2>
+
+    <div class="developer-grid">
+        <article class="developer-card">
+            <span class="developer-icon">🎖️</span>
+            <h3>Cdt. Rudransh Kacher</h3>
+            <p>School No. 1296</p>
+        </article>
+
+        <article class="developer-card">
+            <span class="developer-icon">🎖️</span>
+            <h3>Cdt. Shantnu Singh Thakur</h3>
+            <p>School No. 1297</p>
+        </article>
+    </div>
+
+    <div class="ai-acknowledgement">
+        <h3>AI ASSISTANCE ACKNOWLEDGEMENT</h3>
+        <p>
+            AI tools were used as supporting tools during the development
+            of this project, including assistance with coding, debugging,
+            design suggestions and improvements. The developers reviewed
+            and tested the project.
+        </p>
+    </div>
+</section>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div>
+            <p class="eyebrow">THINK BEFORE YOU CLICK</p>
+            <h1>Your First Line of<br><span>Digital Defence.</span></h1>
+            <p class="description">
+                An interactive cybersecurity platform designed to identify
+                suspicious messages, simulate cyber incidents, understand
+                digital threats and develop safer online habits.
+            </p>
+            <div class="hero-actions">
+                <button onclick="showSection('security')">Launch Security Lab →</button>
+                <button class="secondary" onclick="startGuidedDemo()">Start Guided Demo</button>
+            </div>
+        </div>
+
+        
+        <div class="hero-card">
+            <div class="shield">🛡</div>
+
+            <h3>Stay Alert. Stay Secure.</h3>
+            <p>Awareness is your strongest defence.</p>
+
+            <div class="hero-system-list">
+                <div class="hero-system-item">
+                    <span>Analysis Engine</span>
+                    <strong>READY</strong>
+                </div>
+
+                <div class="hero-system-item">
+                    <span>Privacy Protection</span>
+                    <strong>ACTIVE</strong>
+                </div>
+
+                <div class="hero-system-item">
+                    <span>Learning Modules</span>
+                    <strong>06 AVAILABLE</strong>
+                </div>
+            </div>
+
+            <div class="hero-indicator">
+                <span class="pulse-dot"></span>
+                SECURITY AWARENESS ACTIVE
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD STATISTICS -->
+    <section class="stats">
+        <div class="stat-card">
+            <h2 id="scanCount">0</h2>
+            <p>Messages Analysed</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="quizScore">--</h2>
+            <p>Latest Quiz Score</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="threatCount">0</h2>
+            <p>Risky Patterns Found</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="moduleCount">06</h2>
+            <p>Main Sections</p>
+        </div>
+    </section>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navigation">
+        <button class="active" onclick="showSection('security')">🔍 Security Lab</button>
+        <button onclick="showSection('protection')">🛡️ Protection Centre</button>
+        <button onclick="showSection('incident')">🚨 Incident Simulator</button>
+        <button onclick="showSection('academy')">🧠 Cyber Academy</button>
+        <button onclick="showSection('command')">📊 Command Centre</button>
+        <button onclick="showSection('achievements')">🏆 Achievements</button>
+    </nav>
+
+
+    <!-- 1. SECURITY LAB -->
+    <section id="security" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">MESSAGE INTELLIGENCE</p>
+            <h2>Security Investigation Lab</h2>
+            <p>Analyse messages, investigate suspicious clues and compare examples.</p>
+        </div>
+
+        <div class="sub-navigation">
+            <button onclick="showSubSection('analyzer')">🔍 Phishing Analyzer</button>
+            <button onclick="showSubSection('forensics')">🧬 Forensics Lab</button>
+            <button onclick="showSubSection('comparator')">⚖️ Message Comparator</button>
+            <button onclick="showSubSection('schoolCircular')">🏫 Circular Verification</button>
+        </div>
+
+        <!-- PHISHING ANALYZER -->
+        <div id="analyzer" class="submodule">
+            <div class="section-heading">
+                <h3>Advanced Phishing Analyzer</h3>
+                <p>Examine messages for suspicious language, links and social-engineering indicators.</p>
+            </div>
+
+            <div class="analyzer-layout">
+                <div class="analyzer-main">
+                    <label for="message">MESSAGE CONTENT</label>
+                    <textarea id="message" placeholder="Paste a suspicious message here..."></textarea>
+
+                    <div class="analyzer-actions">
+                        <button onclick="analyzeMessage()">Analyse Message →</button>
+                        <button class="secondary" onclick="loadSample()">Load Sample</button>
+                        <button class="secondary" onclick="clearAnalyzer()">Clear</button>
+                    </div>
+                    
+                    <!-- SCHOOL-SPECIFIC PHISHING PRACTICE LIBRARY -->
+                    <div class="school-phishing-library">
+
+                        <div class="school-phishing-heading">
+                            <span class="live-label">● CADET & STAFF TRAINING</span>
+                            <h3>🏫 School Phishing Scenario Library</h3>
+                            <p>
+                                Investigate fictional messages inspired by situations
+                                that students and school staff may encounter.
+                            </p>
+                        </div>
+
+                        <div class="school-phishing-grid">
+
+                            <article class="school-phishing-card">
+                                <span class="comparison-label">CADET CASE 01</span>
+                                <h4>📢 Examination Update</h4>
+                                <p>Unexpected timetable modification message.</p>
+                                <button type="button" class="secondary"
+                                    onclick="loadSchoolPhishingSample(0)">
+                                    Load Scenario
+                                </button>
+                            </article>
+
+                            <article class="school-phishing-card">
+                                <span class="comparison-label warning-label">CADET CASE 02</span>
+                                <h4>🎖️ Event Registration</h4>
+                                <p>Unverified event registration request.</p>
+                                <button type="button" class="secondary"
+                                    onclick="loadSchoolPhishingSample(1)">
+                                    Load Scenario
+                                </button>
+                            </article>
+
+                            <article class="school-phishing-card">
+                                <span class="comparison-label">STAFF CASE 03</span>
+                                <h4>📁 Document Sharing</h4>
+                                <p>Suspicious request to access a shared document.</p>
+                                <button type="button" class="secondary"
+                                    onclick="loadSchoolPhishingSample(2)">
+                                    Load Scenario
+                                </button>
+                            </article>
+
+                            <article class="school-phishing-card">
+                                <span class="comparison-label warning-label">STAFF CASE 04</span>
+                                <h4>🔐 Account Alert</h4>
+                                <p>Impersonated account security notification.</p>
+                                <button type="button" class="secondary"
+                                    onclick="loadSchoolPhishingSample(3)">
+                                    Load Scenario
+                                </button>
+                            </article>
+
+                        </div>
+
+                        <p class="note">
+                            All scenarios are fictional educational examples.
+                            They are not genuine school communications.
+                        </p>
+
+                    </div>
+
+                    <div id="analysisResult"></div>
+                </div>
+
+                <aside class="info-panel">
+                    <h3>What we examine</h3>
+                    <ul class="feature-list">
+                        <li>Urgent or threatening language</li>
+                        <li>Requests for sensitive information</li>
+                        <li>Suspicious links and URL patterns</li>
+                        <li>Fake prizes and unexpected rewards</li>
+                        <li>Impersonation and account warnings</li>
+                        <li>Unusual requests for immediate action</li>
+                    </ul>
+                    <p class="note">
+                        Educational rule-based screening. Results are indicators,
+                        not proof that a message is malicious or safe.
+                    </p>
+                </aside>
+            </div>
+        </div>
+
+        <!-- PHISHING FORENSICS -->
+        <div id="forensics" class="submodule hidden">
+            <div class="section-heading">
+                <h3>Phishing Forensics Lab</h3>
+                <p>Investigate suspicious messages and identify their warning signs.</p>
+            </div>
+
+            <div class="forensics-panel">
+                <div class="panel-heading">
+                    <h3>Message Investigation Console</h3>
+                    <span class="live-label">● LOCAL ANALYSIS</span>
+                </div>
+
+                <label for="forensicMessage">MESSAGE TO INVESTIGATE</label>
+                <textarea id="forensicMessage" placeholder="Enter a fictional suspicious message..."></textarea>
+
+                <div class="analyzer-actions">
+                    <button onclick="analyzeForensics()">Investigate Message →</button>
+                    <button class="secondary" onclick="loadForensicSample()">Load Sample</button>
+                    <button class="secondary" onclick="clearForensics()">Clear</button>
+                </div>
+
+                <div id="forensicsResult" class="forensics-result">
+                    <p class="empty-state">Investigation findings will appear here.</p>
+                </div>
+            </div>
+
+            <div class="awareness-grid">
+                <article>
+                    <h3>🔎 Language Analysis</h3>
+                    <p>Look for urgency, threats, unusual rewards and manipulative wording.</p>
+                </article>
+                <article>
+                    <h3>🔗 Link Inspection</h3>
+                    <p>Examine visible URL characteristics without opening the link.</p>
+                </article>
+                <article>
+                    <h3>🎭 Identity Clues</h3>
+                    <p>Look for suspicious claims of authority or impersonation.</p>
+                </article>
+            </div>
+
+            <p class="note">
+                Educational text analysis only. It does not inspect email headers,
+                devices or network traffic.
+            </p>
+        </div>
+
+        <!-- MESSAGE COMPARATOR -->
+        <div id="comparator" class="submodule hidden">
+            <div class="section-heading">
+                <h3>Genuine vs Suspicious Message Comparator</h3>
+                <p>Compare two fictional messages and identify their differences.</p>
+            </div>
+
+            <div class="comparator-grid">
+                <article class="comparison-card">
+                    <span class="comparison-label">EXAMPLE A</span>
+                    <h3>Routine School Notice</h3>
+                    <div class="sample-message">
+                        Dear Students,<br><br>
+                        The science exhibition will be held on Friday.
+                        Please check the official school notice board for
+                        the schedule and instructions.<br><br>
+                        Regards,<br>
+                        School Administration
+                    </div>
+                    <p class="note">A routine informational example without a suspicious link or request for sensitive details.</p>
+                </article>
+
+                <article class="comparison-card">
+                    <span class="comparison-label warning-label">EXAMPLE B</span>
+                    <h3>Suspicious Account Alert</h3>
+                    <div class="sample-message suspicious-sample">
+                        URGENT! Your account will be blocked today.
+                        Verify your identity immediately using this
+                        unfamiliar link and provide your password
+                        to prevent permanent suspension!
+                    </div>
+                    <p class="note">Contains urgency, a threat and a request for sensitive information.</p>
+                </article>
+            </div>
+
+            <div class="comparator-actions">
+                <button onclick="compareMessages()">Compare Both Messages →</button>
+            </div>
+
+            <div id="comparisonResult" class="comparison-result">
+                <p class="empty-state">Select Compare to see the analysis.</p>
+            </div>
+        </div>
+        <!-- SCHOOL CIRCULAR VERIFICATION LAB -->
+        <div id="schoolCircular" class="submodule hidden">
+
+            <div class="section-heading">
+                <p class="eyebrow">SCHOOL-SPECIFIC CYBER AWARENESS</p>
+                <h3>🏫 School Circular Verification Lab</h3>
+                <p>
+                    Learn to examine fictional school announcements and identify
+                    suspicious or manipulated information before trusting it.
+                </p>
+            </div>
+
+            <div class="school-circular-intro">
+                <span class="live-label">● TRAINING ENVIRONMENT</span>
+                <h3>Verify Before You Trust</h3>
+                <p>
+                    Select a fictional circular below to investigate its
+                    authenticity indicators and learn safe verification habits.
+                </p>
+            </div>
+
+            <div class="school-circular-grid">
+
+                <article class="school-circular-card">
+                    <span class="comparison-label">CASE 01</span>
+                    <h3>📢 Examination Notice</h3>
+                    <p>Examine an unexpected examination schedule update.</p>
+                    <button onclick="loadSchoolCircular(0)">
+                        Investigate Case →
+                    </button>
+                </article>
+
+                <article class="school-circular-card">
+                    <span class="comparison-label warning-label">CASE 02</span>
+                    <h3>🎖️ Cadet Event Announcement</h3>
+                    <p>Investigate a fictional event registration announcement.</p>
+                    <button onclick="loadSchoolCircular(1)">
+                        Investigate Case →
+                    </button>
+                </article>
+
+                <article class="school-circular-card">
+                    <span class="comparison-label">CASE 03</span>
+                    <h3>🔐 Account Verification Alert</h3>
+                    <p>Examine a suspicious message claiming to be an official alert.</p>
+                    <button onclick="loadSchoolCircular(2)">
+                        Investigate Case →
+                    </button>
+                </article>
+
+            </div>
+
+            <div id="schoolCircularDisplay" class="school-circular-display">
+                <div class="empty-state">
+                    <h3>Investigation Console Ready</h3>
+                    <p>Select a case above to begin your investigation.</p>
+                </div>
+            </div>
+
+            <p class="note">
+                All circulars and scenarios in this laboratory are fictional
+                educational examples. They are not genuine school communications.
+                Always verify actual notices through authorised school channels.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- 2. PROTECTION CENTRE -->
+    <section id="protection" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">PERSONAL CYBER DEFENCE</p>
+            <h2>Protection Centre</h2>
+            <p>Explore practical ways to protect passwords and personal information.</p>
+        </div>
+
+        <div class="sub-navigation">
+            <button onclick="showSubSection('password')">🔑 Password Lab</button>
+            <button onclick="showSubSection('privacy')">🔐 Privacy Simulator</button>
+        </div>
+
+        
+        <!-- PASSWORD FORTRESS -->
+        <div id="password" class="submodule password-fortress">
+
+            <div class="section-heading">
+                <p class="eyebrow">DIGITAL DEFENCE TRAINING</p>
+                <h3>🔐 Password Fortress</h3>
+                <p>Build your understanding of stronger password security.</p>
+            </div>
+
+            <div class="password-panel">
+
+                <div class="incident-top">
+                    <span class="live-label">● SECURITY LAB</span>
+                    <span>DEFENCE MODULE 03</span>
+                </div>
+
+                <div class="password-fortress-icon">🛡️</div>
+
+                <h3>Test Your Password Strength</h3>
+
+                <p>
+                    Enter a fictional test password and discover how
+                    different password characteristics affect its strength.
+                </p>
+
+                <label for="passwordInput">FICTIONAL TEST PASSWORD</label>
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Enter a fictional test password"
+                    oninput="checkPassword()"
+                    autocomplete="off"
+                >
+
+                <div class="meter">
+                    <div id="meterFill"></div>
+                </div>
+
+                <h3 id="passwordResult">Waiting for input...</h3>
+
+                <p id="passwordAdvice">
+                    Your security assessment will appear here.
+                </p>
+
+                <div class="password-security-note">
+                    <strong>⚠️ SECURITY REMINDER</strong>
+                    <p>
+                        Never enter your real password. This laboratory
+                        is intended only for fictional test passwords.
+                        Processing takes place locally in your browser.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- PRIVACY SIMULATOR -->
+        <div id="privacy" class="submodule hidden">
+            <div class="section-heading">
+                <h3>Digital Privacy Simulator</h3>
+                <p>Explore how everyday sharing and permission choices can affect privacy.</p>
+            </div>
+
+            <div class="privacy-panel">
+                <div class="panel-heading">
+                    <h3>Your Fictional App Privacy Settings</h3>
+                    <span class="live-label">● INTERACTIVE</span>
+                </div>
+
+                <p>Select the permissions and sharing choices in this fictional scenario.</p>
+
+                <div class="privacy-options">
+                    <label class="privacy-option">
+                        <input type="checkbox" id="privacyLocation">
+                        <span>
+                            <strong>Location Access</strong>
+                            <small>Allow an unrelated app to access location information.</small>
+                        </span>
+                    </label>
+
+                    <label class="privacy-option">
+                        <input type="checkbox" id="privacyContacts">
+                        <span>
+                            <strong>Contact Access</strong>
+                            <small>Allow an app to access contacts unnecessarily.</small>
+                        </span>
+                    </label>
+
+                    <label class="privacy-option">
+                        <input type="checkbox" id="privacyPublic">
+                        <span>
+                            <strong>Public Personal Details</strong>
+                            <small>Make personal details visible to everyone.</small>
+                        </span>
+                    </label>
+
+                    <label class="privacy-option">
+                        <input type="checkbox" id="privacyUnknown">
+                        <span>
+                            <strong>Unverified App Permission</strong>
+                            <small>Grant permissions without checking the app's purpose.</small>
+                        </span>
+                    </label>
+                </div>
+
+                <button onclick="evaluatePrivacy()">Evaluate My Privacy Choices →</button>
+
+                <div id="privacyResult" class="privacy-result">
+                    <p class="empty-state">Your privacy assessment will appear here.</p>
+                </div>
+
+                <button class="secondary" onclick="resetPrivacy()">Reset Choices</button>
+            </div>
+
+            <p class="note">
+                This simulator uses fictional settings. It does not access or
+                change permissions on your actual device.
+            </p>
+        </div>
+    </section>
+
+    
+    <!-- 3. CYBER DEFENCE CHALLENGE -->
+    <section id="incident" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">CYBER DEFENCE TRAINING</p>
+            <h2>🛡️ Cyber Defence Challenge</h2>
+            <p>Face cyber incidents, make smart decisions, and protect the digital world.</p>
+        </div>
+
+        <div class="incident-panel">
+
+            <div class="incident-top">
+                <span class="live-label">● CHALLENGE MODE</span>
+                <span id="incidentProgress">Scenario 1</span>
+            </div>
+
+            <div class="incident-icon" id="incidentIcon">📩</div>
+
+            <h3 id="incidentTitle">The Suspicious Message</h3>
+
+            <p id="incidentDescription">
+                You receive an unexpected message claiming that your account
+                will be suspended unless you verify your details immediately.
+                What will you do?
+            </p>
+
+            <div id="incidentOptions" class="incident-options">
+                <button onclick="chooseIncident(0)">
+                    Follow the message immediately
+                </button>
+
+                <button onclick="chooseIncident(1)">
+                    Verify through the official website or app
+                </button>
+
+                <button onclick="chooseIncident(2)">
+                    Share the message with friends
+                </button>
+            </div>
+
+            <div id="incidentFeedback" class="incident-feedback">
+                <p>Choose your response and discover the consequences.</p>
+            </div>
+
+            <div class="incident-controls">
+                <button id="incidentNext" onclick="nextIncident()" disabled>
+                    Next Challenge →
+                </button>
+
+                <button class="secondary" onclick="restartIncident()">
+                    Restart Challenge
+                </button>
+            </div>
+
+            <div class="incident-score">
+                <span>DEFENCE SCORE</span>
+                <strong id="incidentScore">0</strong>
+            </div>
+
+        </div>
+
+        <p class="note">
+            All scenarios are fictional and educational.
+            Learn to recognise cyber threats and make safer digital decisions.
+        </p>
+    </section>
+
+
+    <!-- 4. CYBER ACADEMY -->
+    <section id="academy" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">LEARN • PRACTISE • IMPROVE</p>
+            <h2>Cyber Academy</h2>
+            <p>Build cybersecurity awareness through learning and interactive challenges.</p>
+        </div>
+
+        <div class="sub-navigation">
+            <button onclick="showSubSection('quiz')">🧠 Cyber Quiz</button>
+            <button onclick="exitCyberBlitz()">📚 Awareness Centre</button>
+        </div>
+
+        
+        
+        <!-- CYBER BLITZ — FULL SCREEN GAME -->
+        <div id="quiz" class="submodule cyber-blitz-screen">
+
+            <div class="blitz   -topbar">
+                <button type="button" class="secondary blitz-back-button"
+                        onclick="exitCyberBlitz()">
+                    ← BACK TO CYBER ACADEMY
+                </button>
+                <span class="live-label">● ARCADE MODE ACTIVE</span>
+            </div>
+
+            <div class="blitz-title">
+                <h2>⚡ CYBER BLITZ</h2>
+                <p>Beat the clock. Build your streak. Defend the digital world.</p>
+            </div>
+
+            <!-- GAME DASHBOARD -->
+            <div class="blitz-dashboard">
+
+                <div class="blitz-stat">
+                    <span>🏆 SCORE</span>
+                    <strong id="blitzScore">0</strong>
+                </div>
+
+                <div class="blitz-stat">
+                    <span>⏱️ TIME LEFT</span>
+                    <strong id="blitzTimer">--</strong>
+                </div>
+
+                <div class="blitz-stat">
+                    <span>🔥 STREAK</span>
+                    <strong id="blitzStreak">0</strong>
+                </div>
+
+                <div class="blitz-stat">
+                    <span>🎯 ROUND</span>
+                    <strong id="blitzRound">1 / 20</strong>
+                </div>
+
+            </div>
+
+            <!-- GAME PROGRESS -->
+            <div class="blitz-progress-panel">
+                <div class="blitz-progress-label">
+                    <span>MISSION PROGRESS</span>
+                    <span id="blitzProgressText">0% COMPLETE</span>
+                </div>
+
+                <div class="blitz-progress-track">
+                    <div id="blitzProgressFill"></div>
+                </div>
+            </div>
+
+            <!-- GAME QUESTION PANEL -->
+            <div class="quiz-panel cyber-blitz-panel">
+
+                <div class="blitz-question-header">
+                    <span class="live-label">⚡ LIVE CHALLENGE</span>
+                    <span id="questionNumber">ROUND 1</span>
+                </div>
+
+                <h3 id="question"></h3>
+
+                <div id="options"></div>
+
+                <div id="feedback"></div>
+
+                <div class="blitz-controls">
+                    <button id="nextButton" type="button"
+                            onclick="nextQuestion()" disabled>
+                        NEXT CHALLENGE →
+                    </button>
+
+                    <button type="button" class="secondary"
+                            onclick="restartQuiz()">
+                        ↻ RESTART GAME
+                    </button>
+                </div>
+
+            </div>
+
+            <p class="note blitz-note">
+                CYBER BLITZ is an educational game. Scores are generated locally
+                during the demonstration session.
+            </p>
+
+        </div>
+
+
+
+        <!-- AWARENESS CENTRE -->
+        <div id="awareness" class="submodule hidden">
+
+            <div class="section-heading">
+                <p class="eyebrow">CYBER KNOWLEDGE • REAL-WORLD READINESS</p>
+                <h3>Cyber Awareness Centre</h3>
+                <p>Explore cyber incidents, test your decisions and build safer digital habits.</p>
+            </div>
+
+            <!-- LEARNING OVERVIEW -->
+            <div class="awareness-overview">
+                <div class="stat-card">
+                    <span>📚</span>
+                    <h3 id="awarenessCasesCompleted">0</h3>
+                    <p>Case Studies Explored</p>
+                </div>
+                <div class="stat-card">
+                    <span>🎯</span>
+                    <h3 id="awarenessChallengesCompleted">0</h3>
+                    <p>Challenges Completed</p>
+                </div>
+                <div class="stat-card">
+                    <span>🛡️</span>
+                    <h3 id="awarenessChecklistCompleted">0%</h3>
+                    <p>Safety Checklist</p>
+                </div>
+            </div>
+
+            <!-- CASE STUDY ROOM -->
+            <div class="awareness-panel">
+                <div class="section-heading">
+                    <p class="eyebrow">01 / INVESTIGATE</p>
+                    <h3>🔎 Cyber Case Study Room</h3>
+                    <p>Study fictionalised incidents based on common online risks and learn how to respond.</p>
+                </div>
+
+                <div class="awareness-case-buttons">
+                    <button onclick="loadAwarenessCase(0)">Case 01 · Fake Scholarship</button>
+                    <button onclick="loadAwarenessCase(1)">Case 02 · Account Impersonation</button>
+                    <button onclick="loadAwarenessCase(2)">Case 03 · Public File Sharing</button>
+                </div>
+
+                <div id="awarenessCaseDisplay" class="awareness-case-display">
+                    <h4>Welcome to the Case Study Room</h4>
+                    <p>Select a case above to investigate the situation, identify warning signs and discover the lessons.</p>
+                </div>
+            </div>
+
+            
+            <!-- PHISHING DETECTIVE -->
+            <div class="awareness-panel phishing-detective">
+
+                <div class="section-heading">
+                    <p class="eyebrow">02 / INVESTIGATE</p>
+                    <h3>🕵️ Phishing Detective</h3>
+                    <p>Investigate digital situations, identify suspicious behaviour, and choose the safest response.</p>
+                </div>
+
+                <div class="awareness-challenge-header">
+                    <span id="awarenessChallengeNumber">Challenge 1 of 5</span>
+                    <span id="awarenessChallengeScore">0</span>
+                </div>
+
+                <div class="detective-case-label">
+                    🔍 DIGITAL INVESTIGATION / ACTIVE CASE
+                </div>
+
+                <div id="awarenessChallengeDisplay">
+
+                    <h4 id="awarenessChallengeQuestion">
+                        Loading your first investigation...
+                    </h4>
+
+                    <div id="awarenessChallengeOptions"></div>
+
+                    <p id="awarenessChallengeFeedback" aria-live="polite"></p>
+
+                    <button
+                        id="awarenessChallengeNext"
+                        onclick="nextAwarenessChallenge()"
+                        disabled>
+                        Next Investigation →
+                    </button>
+
+                </div>
+
+                <p class="note">
+                    DETECTIVE PROTOCOL: Think carefully, verify information, and never trust suspicious requests blindly.
+                </p>
+
+            </div>
+
+
+            <!-- MYTH VS FACT -->
+            <div class="awareness-panel">
+                <div class="section-heading">
+                    <p class="eyebrow">03 / UNDERSTAND</p>
+                    <h3>🧠 Cyber Myth vs Fact</h3>
+                    <p>Select each card to reveal the correct explanation.</p>
+                </div>
+
+                <div class="awareness-myth-grid">
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 01</h4>
+                        <p>Only suspicious-looking emails can be phishing attempts.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            Phishing messages can look professional and imitate familiar organisations. Check the sender, request and destination independently.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 02</h4>
+                        <p>A strong password can be reused on every website.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            Use a different password for each important account. Reuse can put several accounts at risk if one service is compromised.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 03</h4>
+                        <p>HTTPS means a website is completely trustworthy.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            HTTPS protects the connection, but it does not prove that a website or its owner is legitimate.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 04</h4>
+                        <p>Deleting a social media post always removes it permanently.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            Others may have saved or shared copies. Think carefully before publishing personal information.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 05</h4>
+                        <p>Public Wi-Fi is always safe if it has a password.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            A network password does not guarantee that the network is genuine or secure. Avoid sensitive activities on untrusted networks.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                    <article class="awareness-myth-card" onclick="toggleAwarenessMyth(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAwarenessMyth(this)}">
+                        <h4>MYTH 06</h4>
+                        <p>Installing updates is only about getting new features.</p>
+                        <div class="awareness-myth-answer hidden">
+                            <strong>FACT:</strong>
+                            Updates often fix security weaknesses and improve device protection.
+                        </div>
+                        <span>Click to reveal ↓</span>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- SAFETY CHECKLIST -->
+            <div class="awareness-panel">
+                <div class="section-heading">
+                    <p class="eyebrow">04 / TAKE ACTION</p>
+                    <h3>🛡️ Personal Cyber Safety Checklist</h3>
+                    <p>Review these habits and mark the ones you already follow.</p>
+                </div>
+
+                <div class="awareness-checklist">
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I use unique passwords for important accounts.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I enable multi-factor authentication where available.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I verify unexpected messages before responding.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I check website addresses before signing in.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I review app permissions and privacy settings.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I keep my device and applications updated.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I avoid sharing personal information publicly.
+                    </label>
+
+                    <label>
+                        <input type="checkbox" class="awareness-safety-check" onchange="updateAwarenessProgress()">
+                        I know how to report suspicious online activity.
+                    </label>
+
+                </div>
+
+                <div class="awareness-progress-track">
+                    <div id="awarenessProgressBar" class="awareness-progress-fill" style="width:0%"></div>
+                </div>
+
+                <p id="awarenessProgressText">0 of 8 safety habits reviewed.</p>
+                <div id="awarenessCompletionBadge" class="awareness-completion-badge hidden">
+                    <span class="badge-icon">🏆</span>
+                    <div>
+                        <strong>CYBER SAFETY CHAMPION</strong>
+                        <p>All eight safety habits completed. Excellent work!</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="awareness-completion">
+                <h3>🏆 Keep Learning. Stay Protected.</h3>
+                <p>Cybersecurity is not a one-time activity. It is a habit of thinking carefully before acting online.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 5. COMMAND CENTRE -->
+    <section id="command" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">CYBERSHIELD SYSTEM OVERVIEW</p>
+            <h2>Command Centre</h2>
+            <p>Monitor project activity, explore analytics and review cybersecurity awareness alerts.</p>
+        </div>
+
+        <div class="sub-navigation">
+            <button onclick="showSubSection('activity')">📡 Activity Monitor</button>
+            <button onclick="showSubSection('analytics')">📊 Analytics</button>
+            <button onclick="showSubSection('alerts')">⚠️ Security Alerts</button>
+        </div>
+
+        <!-- ACTIVITY MONITOR -->
+        <div id="activity" class="submodule">
+            <div class="section-heading">
+                <h3>Live Security Activity</h3>
+                <p>Observe activity generated by your CyberShield demonstration.</p>
+            </div>
+
+            <div class="activity-overview">
+                <div class="activity-card">
+                    <span class="pulse-dot"></span>
+                    <h3 id="activityStatus">MONITORING ACTIVE</h3>
+                    <p>Local demonstration monitor</p>
+                </div>
+                <div class="activity-card">
+                    <h3 id="activityTotal">0</h3>
+                    <p>Recorded Events</p>
+                </div>
+            </div>
+
+            <div class="activity-log">
+                <div class="panel-heading">
+                    <h3>Security Event Log</h3>
+                    <span class="live-label">● ACTIVITY</span>
+                </div>
+                <div id="activityLog">
+                    <p class="empty-state">Waiting for security activity...</p>
+                </div>
+            </div>
+
+            <p class="note">
+                This panel displays events produced by the local project.
+                It does not monitor your device or network.
+            </p>
+        </div>
+
+        <!-- ANALYTICS -->
+        <div id="analytics" class="submodule hidden">
+            <div class="section-heading">
+                <h3>Visual Analytics Dashboard</h3>
+                <p>Understand your project's analysis activity through visual statistics.</p>
+            </div>
+
+            <div class="analytics-summary">
+                <div class="analytics-card">
+                    <h3 id="analyticsScans">0</h3>
+                    <p>Total Analyses</p>
+                </div>
+                <div class="analytics-card">
+                    <h3 id="analyticsHigh">0</h3>
+                    <p>High-Risk Results</p>
+                </div>
+                <div class="analytics-card">
+                    <h3 id="analyticsModerate">0</h3>
+                    <p>Moderate-Risk Results</p>
+                </div>
+                <div class="analytics-card">
+                    <h3 id="analyticsLow">0</h3>
+                    <p>Other Results</p>
+                </div>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="chart-panel">
+                    <h3>Risk Category Distribution</h3>
+                    <div id="riskChart" class="chart-area">
+                        <p class="empty-state">Charts will appear after analysis.</p>
+                    </div>
+                </div>
+                <div class="chart-panel">
+                    <h3>Activity Overview</h3>
+                    <div id="activityChart" class="chart-area">
+                        <p class="empty-state">Activity statistics will appear here.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="note">
+                Analytics are based on demonstrations and scans performed
+                within this browser session.
+            </p>
+        </div>
+
+        <!-- ALERTS -->
+        <div id="alerts" class="submodule hidden">
+            <div class="section-heading">
+                <h3>Cybersecurity News & Alerts</h3>
+                <p>Explore important cyber-safety topics and practical precautions.</p>
+            </div>
+
+            <div class="alert-banner">
+                <span>⚠️</span>
+                <div>
+                    <h3>Security Awareness Reminder</h3>
+                    <p>Never share your OTP, password or banking PIN with anyone.</p>
+                </div>
+            </div>
+
+            <div class="alerts-grid">
+                <article class="alert-card">
+                    <span class="alert-tag">PHISHING ALERT</span>
+                    <h3>Fake Delivery Notifications</h3>
+                    <p>Unexpected delivery messages may use fake links to collect personal information.</p>
+                    <p class="alert-advice">Safety tip: Check delivery information through the official service website or app.</p>
+                </article>
+                <article class="alert-card">
+                    <span class="alert-tag">DIGITAL FRAUD</span>
+                    <h3>Fake Prize and Scholarship Offers</h3>
+                    <p>Unexpected reward messages may request registration fees or sensitive details.</p>
+                    <p class="alert-advice">Safety tip: Verify opportunities through official institutional sources.</p>
+                </article>
+                <article class="alert-card">
+                    <span class="alert-tag">ACCOUNT SECURITY</span>
+                    <h3>Impersonation Messages</h3>
+                    <p>Messages pretending to be from trusted organisations may pressure users to act quickly.</p>
+                    <p class="alert-advice">Safety tip: Contact the organisation through a verified channel.</p>
+                </article>
+                <article class="alert-card">
+                    <span class="alert-tag">PRIVACY</span>
+                    <h3>Personal Information Protection</h3>
+                    <p>Oversharing personal information can increase exposure to online scams.</p>
+                    <p class="alert-advice">Safety tip: Review privacy settings and limit unnecessary sharing.</p>
+                </article>
+            </div>
+
+            <p class="note">
+                These are educational awareness examples, not verified breaking
+                news or live threat-intelligence reports.
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS -->
+    <section id="achievements" class="module hidden">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR CYBER SAFETY JOURNEY</p>
+            <h2>Achievement & Certificate Centre</h2>
+            <p>Complete learning activities and collect CyberShield achievements.</p>
+        </div>
+
+        <div class="achievement-overview">
+            <div class="achievement-score">
+                <span>YOUR TOTAL POINTS</span>
+                <h2 id="achievementPoints">0</h2>
+                <p>Keep learning and exploring!</p>
+            </div>
+            <div class="achievement-score">
+                <span>BADGES UNLOCKED</span>
+                <h2 id="badgeCount">0 / 5</h2>
+                <p>Your learning milestones</p>
+            </div>
+        </div>
+
+        <div class="badge-grid" id="badgeGrid">
+            <article class="achievement-badge locked" id="badgeAnalyzer">
+                <span>🔍</span>
+                <h3>Threat Detective</h3>
+                <p>Complete a message analysis.</p>
+                <small>LOCKED</small>
+            </article>
+            <article class="achievement-badge locked" id="badgeQuiz">
+                <span>🧠</span>
+                <h3>Cyber Scholar</h3>
+                <p>Complete the cyber safety quiz.</p>
+                <small>LOCKED</small>
+            </article>
+            <article class="achievement-badge locked" id="badgeIncident">
+                <span>🚨</span>
+                <h3>Incident Responder</h3>
+                <p>Complete the incident simulation.</p>
+                <small>LOCKED</small>
+            </article>
+            <article class="achievement-badge locked" id="badgePrivacy">
+                <span>🔐</span>
+                <h3>Privacy Guardian</h3>
+                <p>Complete the privacy simulation.</p>
+                <small>LOCKED</small>
+            </article>
+            <article class="achievement-badge locked" id="badgeExplorer">
+                <span>🏆</span>
+                <h3>Cyber Explorer</h3>
+                <p>Explore multiple learning modules.</p>
+                <small>LOCKED</small>
+            </article>
+        </div>
+
+        <div class="certificate-panel">
+            <h3>CyberShield Achievement Certificate</h3>
+            <p>Enter a display name to prepare your certificate.</p>
+
+            <label for="certificateName">DISPLAY NAME</label>
+            <input type="text" id="certificateName" maxlength="40"
+                placeholder="Enter your name">
+
+            <button onclick="generateCertificate()">Generate Certificate →</button>
+
+            <div id="certificateArea" class="certificate-area">
+                <p class="empty-state">Your certificate will appear here.</p>
+            </div>
+        </div>
+
+        <p class="note">
+            Points and achievements are educational demonstration rewards.
+            They are stored only for the current browser session.
+        </p>
+    </section>
+
+    <!-- DEMO ACCESS -->
+    <section class="demo-launch-card">
+        <div>
+            <p class="eyebrow">EXHIBITION EXPERIENCE</p>
+            <h2>Ready to explore CyberShield?</h2>
+            <p>Launch the guided presentation or let visitors explore the interactive project.</p>
+        </div>
+        <div class="demo-actions">
+            <button onclick="showSection('security'); startInteractiveDemo()">Start Interactive Demo →</button>
+            <button class="secondary" onclick="startGuidedDemo()">Start Guided Presentation</button>
+        </div>
+        <div id="demoContent" class="demo-content">
+            <h3>CyberShield Demonstration</h3>
+            <p>Explore the six main sections to experience the project.</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    CYBERSHIELD | SCIENCE EXHIBITION PROJECT
+    <p>Interactive cybersecurity awareness and educational screening platform</p>
+    <p class="footer-status">THINK BEFORE YOU CLICK • STAY ALERT • STAY SECURE</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
