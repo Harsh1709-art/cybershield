@@ -4551,4 +4551,29 @@ body.cyber-blitz-active > #quiz.cyber-blitz-screen {
     font-size: 12px;
     line-height: 1.6;
 }
+/* CYBERSHIELD MODULE IMAGES */
+.module-image {
+    margin: 20px auto;
+    overflow: hidden;
+    border: 1px solid rgba(0, 210, 255, 0.25);
+    border-radius: 12px;
+    background: #071525;
+}
 
+.module-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.threats-image {
+    max-width: 480px;
+}
+
+.protection-image {
+    max-width: 350px;
+}
+
+.academy-image {
+    max-width: 420px;
+}
